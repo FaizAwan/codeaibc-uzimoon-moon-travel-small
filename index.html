@@ -1,0 +1,1253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Moon Travel, Karachi — Flights, Coach, Train, Tours &amp; Umrah</title>
+<meta name="description" content="Moon Travel Karachi: flights, luxury coach and train bookings across Pakistan, Hunza, Swat, Naran and Murree tours, and Umrah packages. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#071c3a; --navy2:#0a2a5a; --navy3:#103a78;
+  --yellow:#ffc21a; --yellow2:#ffb300;
+  --ink:#12233d; --muted:#5a6b84; --line:#e2e9f4;
+  --bg:#f4f7fc; --card:#ffffff; --green:#1faa55;
+  --shadow:0 18px 40px rgba(7,28,58,.16);
+  --shadow-sm:0 8px 22px rgba(7,28,58,.12);
+  --r:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:var(--bg);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select{font:inherit;min-height:44px}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+
+/* ---------- Top bar ---------- */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(7,28,58,.97);color:#fff;
+  box-shadow:0 6px 24px rgba(7,28,58,.35)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:44px}
+.logo-badge{width:46px;height:46px;border-radius:14px;background:var(--yellow);color:var(--navy);
+  display:grid;place-items:center;font-size:26px;font-weight:900;transform:rotate(-6deg);
+  box-shadow:0 8px 18px rgba(255,194,26,.45)}
+.logo b{font-size:22px;letter-spacing:.2px;line-height:1}
+.logo b span{color:var(--yellow)}
+.logo small{display:block;font-size:10.5px;letter-spacing:2.6px;color:#b9cbe6;font-weight:600;margin-top:3px}
+.topnav{display:none;gap:4px;margin-left:auto}
+.topnav a{color:#dbe7fa;text-decoration:none;font-weight:600;font-size:14.5px;padding:12px 13px;border-radius:10px}
+.topnav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.top-actions{margin-left:auto;display:flex;align-items:center;gap:10px}
+.topnav + .top-actions{margin-left:0}
+.phone{display:none;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:10px 4px}
+.phone small{display:block;font-size:10.5px;color:#b9cbe6;font-weight:600;letter-spacing:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;
+  text-decoration:none;font-weight:700;border-radius:14px;padding:12px 20px;font-size:15px;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:var(--green);color:#fff;box-shadow:0 10px 22px rgba(31,170,85,.4)}
+.btn-wa:hover{background:#178a44}
+.btn-yellow{background:var(--yellow);color:var(--navy);box-shadow:0 12px 26px rgba(255,194,26,.45)}
+.btn-yellow:hover{background:var(--yellow2)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy3)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--navy)}
+.hero-bg{position:absolute;inset:-12% 0;background:url(assets/photo-01.jpg) center 62%/cover no-repeat;
+  will-change:transform}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,28,58,.72) 0%,rgba(7,28,58,.38) 46%,rgba(7,28,58,.88) 100%)}
+.hero-in{position:relative;padding:52px 0 40px}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px);border-radius:999px;
+  padding:8px 16px;font-size:13px;font-weight:600}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--yellow);display:block}
+.hero h1{font-size:clamp(38px,8.4vw,72px);line-height:1.04;font-weight:900;margin:18px 0 12px;max-width:820px;
+  text-shadow:0 6px 30px rgba(0,0,0,.45)}
+.hero h1 .y{color:var(--yellow)}
+.hero p.sub{font-size:clamp(15.5px,2.6vw,19px);color:#e6eefc;max-width:640px;margin:0 0 26px;line-height:1.55}
+
+/* Search box */
+.searchbox{background:#fff;color:var(--ink);border-radius:24px;box-shadow:0 30px 60px rgba(3,14,34,.5);
+  padding:18px;position:relative}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--bg);
+  border:1px solid var(--line);border-radius:16px;padding:6px;margin-bottom:16px}
+.tab{border:0;background:transparent;border-radius:12px;font-weight:800;font-size:14px;letter-spacing:.6px;
+  color:var(--muted);cursor:pointer;padding:12px 4px;display:flex;align-items:center;justify-content:center;gap:7px}
+.tab svg{width:20px;height:20px;flex:none}
+.tab[aria-selected="true"]{background:var(--navy);color:#fff;box-shadow:0 8px 18px rgba(7,28,58,.35)}
+.tab[aria-selected="true"] svg{color:var(--yellow)}
+.fields{display:grid;grid-template-columns:1fr;gap:12px}
+.field label{display:block;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--muted);margin:0 0 6px 4px}
+.field select,.field input{width:100%;border:2px solid var(--line);border-radius:14px;padding:12px 14px;
+  font-weight:600;font-size:16px;color:var(--ink);background:#fff;appearance:none}
+.field select:focus,.field input:focus{outline:none;border-color:var(--yellow2);box-shadow:0 0 0 4px rgba(255,194,26,.25)}
+.route-row{display:grid;grid-template-columns:1fr 44px 1fr;gap:8px;align-items:end}
+.swap{width:44px;height:52px;border-radius:14px;border:2px solid var(--line);background:var(--navy);
+  color:var(--yellow);cursor:pointer;display:grid;place-items:center;font-size:19px;font-weight:900}
+.swap:active{transform:rotate(180deg)}
+.search-btn{width:100%;font-size:17px;padding:16px;border-radius:16px}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:22px;font-size:14px;font-weight:600;color:#e6eefc}
+.hero-points span{display:inline-flex;gap:8px;align-items:center}
+.hero-points b{color:var(--yellow)}
+
+/* stats */
+.stats{background:var(--navy);color:#fff}
+.stats-in{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;padding:22px 0}
+.stat{text-align:center;padding:8px 4px}
+.stat b{display:block;font-size:28px;font-weight:900;color:var(--yellow);line-height:1.1}
+.stat span{font-size:12.5px;color:#b9cbe6;font-weight:600;letter-spacing:.4px}
+
+/* ---------- Sections ---------- */
+section{padding:56px 0 8px}
+.sec-head{max-width:680px;margin-bottom:26px}
+.sec-head .kick{color:var(--navy3);font-weight:800;font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(28px,5.6vw,44px);font-weight:900;line-height:1.12;margin:8px 0 10px;color:var(--navy)}
+.sec-head h2 .y{color:#e79a00}
+.sec-head p{color:var(--muted);margin:0;line-height:1.6;font-size:15.5px}
+
+/* results */
+.results-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:16px}
+.results-meta h3{margin:0;font-size:20px;font-weight:800;color:var(--navy)}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;
+  font-size:13px;font-weight:700;color:var(--navy2)}
+.chip.y{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}
+.results{display:grid;gap:16px}
+.result{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-sm);
+  display:grid;grid-template-columns:1fr;transform-style:preserve-3d;will-change:transform}
+.result-photo{position:relative;height:170px;overflow:hidden}
+.result-photo img{width:100%;height:100%;object-fit:cover}
+.result-photo .co{position:absolute;left:14px;bottom:12px;background:rgba(7,28,58,.88);color:#fff;
+  font-weight:800;font-size:15px;padding:7px 14px;border-radius:10px}
+.result-photo .seats{position:absolute;right:14px;top:12px;background:var(--yellow);color:var(--navy);
+  font-weight:800;font-size:12.5px;padding:6px 11px;border-radius:999px}
+.result-body{padding:18px}
+.times{display:flex;align-items:center;gap:12px}
+.time b{display:block;font-size:23px;font-weight:900;color:var(--navy);line-height:1.1}
+.time span{font-size:13px;color:var(--muted);font-weight:600}
+.track{flex:1;text-align:center;min-width:70px}
+.track .dur{font-size:12px;font-weight:700;color:var(--muted)}
+.track .line{height:3px;border-radius:3px;background:var(--line);position:relative;margin:7px 2px}
+.track .line::before,.track .line::after{content:"";position:absolute;top:50%;width:9px;height:9px;
+  border-radius:50%;background:var(--yellow2);transform:translateY(-50%)}
+.track .line::before{left:-2px}.track .line::after{right:-2px}
+.track .mode{font-size:12px;font-weight:700;color:var(--navy3)}
+.result-foot{display:flex;align-items:center;gap:14px;margin-top:16px;padding-top:16px;border-top:1px dashed var(--line)}
+.price small{display:block;font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.8px}
+.price b{font-size:24px;font-weight:900;color:var(--navy)}
+.price .per{font-size:12.5px;color:var(--muted);font-weight:600}
+.result-foot .btn{margin-left:auto;padding:13px 26px}
+.empty{background:#fff;border-radius:var(--r);padding:34px 22px;text-align:center;box-shadow:var(--shadow-sm)}
+.empty h3{margin:0 0 8px;color:var(--navy);font-size:20px}
+.empty p{color:var(--muted);margin:0 auto 18px;max-width:440px;line-height:1.6}
+.note{color:var(--muted);font-size:13px;margin:16px 2px 0}
+
+/* tours */
+.tours{display:grid;gap:18px}
+.tour{background:#fff;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-sm);
+  transform-style:preserve-3d;will-change:transform}
+.tour-photo{position:relative;height:230px;overflow:hidden}
+.tour-photo img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.tour:hover .tour-photo img{transform:scale(1.07)}
+.tour-photo .days{position:absolute;left:14px;top:14px;background:var(--yellow);color:var(--navy);
+  font-weight:800;font-size:12.5px;padding:6px 12px;border-radius:999px}
+.tour-body{padding:20px}
+.tour-body h3{margin:0 0 6px;font-size:23px;font-weight:900;color:var(--navy)}
+.tour-body p{margin:0 0 14px;color:var(--muted);font-size:14.5px;line-height:1.6}
+.tour-tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.tour-tags span{background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:5px 11px;font-size:12px;font-weight:700;color:var(--navy2)}
+.tour-foot{display:flex;align-items:center;gap:12px}
+.sample{font-size:10.5px;font-weight:800;letter-spacing:1.2px;color:#e79a00}
+
+/* umrah */
+.umrah{position:relative;border-radius:28px;overflow:hidden;color:#fff;box-shadow:var(--shadow)}
+.umrah img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.umrah-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,28,58,.94) 8%,rgba(7,28,58,.72) 55%,rgba(7,28,58,.25) 100%)}
+.umrah-in{position:relative;padding:38px 24px;max-width:620px}
+.umrah .kick{color:var(--yellow);font-weight:800;font-size:12.5px;letter-spacing:2.4px}
+.umrah h2{font-size:clamp(30px,6vw,46px);font-weight:900;line-height:1.12;margin:10px 0 12px}
+.umrah p{color:#e6eefc;line-height:1.65;margin:0 0 18px;font-size:15.5px}
+.umrah ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px}
+.umrah li{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:15px}
+.umrah li b{color:var(--yellow)}
+.umrah-price{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.umrah-price .p b{font-size:32px;font-weight:900;color:var(--yellow)}
+.umrah-price .p span{display:block;font-size:12px;color:#b9cbe6;font-weight:700;letter-spacing:.8px}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.g-item{position:relative;border-radius:20px;overflow:hidden;height:190px;box-shadow:var(--shadow-sm);
+  transform-style:preserve-3d;will-change:transform}
+.g-item img{width:100%;height:100%;object-fit:cover}
+.g-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 13px;color:#fff;
+  font-weight:800;font-size:16px;background:linear-gradient(180deg,transparent,rgba(7,28,58,.85))}
+.g-item figcaption small{display:block;font-weight:600;font-size:12px;color:#cfe0f7}
+figure{margin:0}
+
+/* reviews */
+.reviews{display:grid;gap:16px}
+.review{background:#fff;border-radius:var(--r);padding:24px;box-shadow:var(--shadow-sm);
+  transform-style:preserve-3d;will-change:transform}
+.stars{color:#f5a400;font-size:19px;letter-spacing:3px}
+.review p{color:var(--ink);line-height:1.65;margin:12px 0 18px;font-size:15px}
+.reviewer{display:flex;align-items:center;gap:12px}
+.avatar{width:48px;height:48px;border-radius:50%;background:var(--navy);color:var(--yellow);
+  display:grid;place-items:center;font-weight:900;font-size:18px}
+.reviewer b{display:block;color:var(--navy)}
+.reviewer span{font-size:13px;color:var(--muted);font-weight:600}
+
+/* footer */
+footer{background:var(--navy);color:#cfe0f7;margin-top:64px}
+.foot-in{display:grid;gap:30px;padding:46px 0 30px}
+.foot-in h4{color:#fff;margin:0 0 14px;font-size:16px}
+.foot-in p{margin:0;line-height:1.7;font-size:14.5px}
+.foot-links{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.foot-links a{color:#cfe0f7;text-decoration:none;font-weight:600;font-size:14.5px;
+  display:inline-flex;padding:9px 0;min-height:36px;align-items:center}
+.foot-links a:hover{color:var(--yellow)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding:20px 0 26px;
+  display:flex;flex-wrap:wrap;gap:8px 26px;font-size:13px;color:#93aed4}
+.foot-bottom b{color:#fff}
+
+/* floating whatsapp */
+.fab{position:fixed;right:16px;z-index:70;width:60px;height:60px;border-radius:50%;
+  background:var(--green);display:grid;place-items:center;box-shadow:0 14px 30px rgba(31,170,85,.5);
+  bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.fab svg{width:31px;height:31px;fill:#fff}
+.fab:active{transform:scale(.93)}
+
+/* reveal */
+.reveal{opacity:1;transform:none}
+.reveal.in{opacity:1;transform:none}
+
+@media(min-width:640px){
+  .fields{grid-template-columns:1fr 1fr}
+  .route-row{grid-column:1/-1}
+  .stats-in{grid-template-columns:repeat(4,1fr)}
+  .tours{grid-template-columns:repeat(2,1fr)}
+  .reviews{grid-template-columns:repeat(3,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .g-item{height:230px}
+  .foot-in{grid-template-columns:1.5fr 1fr 1fr 1.2fr}
+  .phone{display:block}
+}
+@media(min-width:900px){
+  .topnav{display:flex}
+  .fields{grid-template-columns:1.7fr 1fr 1fr auto;align-items:end}
+  .route-row{grid-column:auto}
+  .search-btn{width:auto;padding:16px 34px}
+  .result{grid-template-columns:300px 1fr}
+  .result-photo{height:100%;min-height:210px}
+  .tours{grid-template-columns:repeat(4,1fr)}
+  .tour-photo{height:200px}
+  .umrah-in{padding:56px 52px}
+  .hero-in{padding:76px 0 56px}
+}
+/* ---------- Booking detail / seat map / ticket ---------- */
+.result,.tour{cursor:pointer}
+.avail-pill{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800;padding:6px 11px;border-radius:999px;background:#e8f7ee;color:#147a3d}
+.avail-pill i{width:8px;height:8px;border-radius:50%;background:#1faa55;display:block}
+.avail-pill.low{background:#fff3d6;color:#9a6200}.avail-pill.low i{background:#f5a400}
+.avail-pill.full{background:#fde8e8;color:#b42318}.avail-pill.full i{background:#d92d20}
+.sheet-overlay{position:fixed;inset:0;z-index:200;background:rgba(4,16,36,.72);backdrop-filter:blur(4px);display:none}
+.sheet-overlay.open{display:block}
+.sheet{position:absolute;inset:auto 0 0 0;max-height:94dvh;overflow-y:auto;background:var(--bg);border-radius:26px 26px 0 0;box-shadow:0 -20px 60px rgba(0,0,0,.45);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.sheet-in{width:min(880px,100% - 28px);margin-inline:auto;padding:0 0 34px}
+.sheet-hero{position:relative;margin:0 -14px;height:210px;overflow:hidden}
+.sheet-hero img{width:100%;height:100%;object-fit:cover}
+.sheet-hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,28,58,.25),rgba(7,28,58,.88))}
+.sheet-hero .cap{position:absolute;left:18px;right:64px;bottom:16px;color:#fff}
+.sheet-hero .cap small{font-weight:800;letter-spacing:1.6px;font-size:11px;color:var(--yellow)}
+.sheet-hero .cap h3{margin:4px 0 2px;font-size:clamp(24px,5vw,36px);font-weight:900;line-height:1.1}
+.sheet-hero .cap p{margin:0;color:#dbe7fa;font-weight:600;font-size:14px}
+.sheet-close{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:22px;font-weight:900;cursor:pointer;box-shadow:var(--shadow-sm);z-index:2}
+.steps{display:flex;gap:6px;margin:18px 0 4px}
+.steps span{flex:1;text-align:center;font-size:11.5px;font-weight:800;letter-spacing:.4px;color:var(--muted);padding:9px 2px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.steps span.on{background:var(--navy);color:#fff}.steps span.on b{color:var(--yellow)}
+.panel{background:#fff;border-radius:20px;box-shadow:var(--shadow-sm);padding:20px;margin-top:16px}
+.panel h4{margin:0 0 6px;font-size:19px;font-weight:900;color:var(--navy)}
+.panel .hint{color:var(--muted);font-size:13.5px;line-height:1.55;margin:0 0 14px}
+.date-chips{display:flex;gap:9px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.date-chips::-webkit-scrollbar{display:none}
+.date-chip{flex:0 0 auto;min-width:86px;border:2px solid var(--line);background:#fff;border-radius:16px;padding:10px 8px;cursor:pointer;text-align:center;color:var(--ink)}
+.date-chip b{display:block;font-size:15px;color:var(--navy)}
+.date-chip span{display:block;font-size:11.5px;font-weight:700;color:var(--muted);margin-top:2px}
+.date-chip .left{color:#147a3d}.date-chip .left.low{color:#9a6200}.date-chip .left.full{color:#b42318}
+.date-chip.sel{border-color:var(--yellow2);background:#fff8e1;box-shadow:0 0 0 3px rgba(255,194,26,.3)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;font-weight:700;color:var(--navy2);margin:6px 0 14px}
+.legend i{display:inline-block;width:20px;height:20px;border-radius:6px 6px 3px 3px;vertical-align:-4px;margin-right:7px;border:2px solid}
+.legend .lg-av i{background:#e8f7ee;border-color:#1faa55}
+.legend .lg-bk i{background:#f6c9c6;border-color:#d92d20}
+.legend .lg-sel i{background:var(--yellow);border-color:var(--yellow2)}
+.cabin{background:linear-gradient(180deg,#eef4fd,#fff);border:2px solid var(--line);border-radius:90px 90px 24px 24px;padding:20px 12px 16px;max-width:460px;margin-inline:auto}
+.cabin.coach,.cabin.train{border-radius:34px 34px 24px 24px}
+.cabin-front{text-align:center;font-size:11px;font-weight:900;letter-spacing:2px;color:var(--muted);margin-bottom:14px}
+.seat-row{display:flex;align-items:center;justify-content:center;gap:6px;margin-bottom:7px}
+.seat-row .rno{width:24px;text-align:center;font-size:11.5px;font-weight:800;color:var(--muted)}
+.aisle{width:30px;text-align:center;color:#b7c6dc;font-weight:900}
+.seat{width:42px;height:42px;min-height:42px;border-radius:11px 11px 5px 5px;border:2px solid #1faa55;background:#e8f7ee;color:#0d5c2e;font-weight:900;font-size:13px;cursor:pointer;padding:0;transition:transform .12s ease}
+.seat:active{transform:scale(.92)}
+.seat.booked{background:#f6c9c6;border-color:#e5a09b;color:#a33;cursor:not-allowed;text-decoration:line-through}
+.seat.selected{background:var(--yellow);border-color:var(--yellow2);color:var(--navy);box-shadow:0 6px 14px rgba(255,194,26,.55)}
+.seat.win{box-shadow:inset 0 -5px 0 rgba(16,58,120,.22)}
+.seat.selected.win{box-shadow:0 6px 14px rgba(255,194,26,.55),inset 0 -5px 0 rgba(16,58,120,.3)}
+.full-note{background:#fde8e8;border:1px solid #f3b8b3;color:#8f1d14;border-radius:14px;padding:14px 16px;font-weight:700;font-size:14.5px;line-height:1.55}
+.summary-lines{display:grid;gap:9px;font-size:14.5px}
+.summary-lines div{display:flex;justify-content:space-between;gap:14px}
+.summary-lines span{color:var(--muted);font-weight:600}
+.summary-lines b{color:var(--navy);text-align:right}
+.summary-lines .total{border-top:1px dashed var(--line);padding-top:12px;font-size:18px}
+.summary-lines .total b{font-size:22px;font-weight:900}
+.form-grid{display:grid;gap:13px}
+.form-grid label{display:block;font-size:11.5px;font-weight:800;letter-spacing:1.3px;color:var(--muted);margin:0 0 6px 3px}
+.form-grid input,.form-grid select{width:100%;border:2px solid var(--line);border-radius:14px;padding:13px 14px;font-weight:600;font-size:16px;color:var(--ink);background:#fff}
+.form-grid input:focus,.form-grid select:focus{outline:none;border-color:var(--yellow2);box-shadow:0 0 0 4px rgba(255,194,26,.25)}
+.form-err{display:none;background:#fde8e8;color:#8f1d14;border-radius:12px;padding:12px 14px;font-weight:700;font-size:14px}
+.form-err.show{display:block}
+.sheet-actions{display:grid;gap:11px;margin-top:18px}
+.sheet-actions .btn{padding:16px;font-size:16.5px;border-radius:16px;width:100%}
+.btn-ghost{background:#fff;color:var(--navy);border:2px solid var(--line)}
+.detail-list{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.detail-list li{display:flex;gap:11px;align-items:flex-start;font-size:14.5px;line-height:1.55;color:var(--ink)}
+.detail-list li b{color:var(--navy)}
+.detail-list .tick{flex:none;width:24px;height:24px;border-radius:50%;background:#e8f7ee;color:#147a3d;display:grid;place-items:center;font-weight:900;font-size:13px}
+.pax-stepper{display:flex;align-items:center;gap:14px}
+.pax-stepper button{width:48px;height:48px;border-radius:14px;border:2px solid var(--line);background:#fff;font-size:22px;font-weight:900;color:var(--navy);cursor:pointer}
+.pax-stepper b{font-size:20px;color:var(--navy);min-width:28px;text-align:center}
+.ticket{background:#fff;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);margin-top:16px}
+.ticket-top{background:var(--navy);color:#fff;padding:20px 22px;display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.ticket-top small{display:block;letter-spacing:1.8px;font-size:10.5px;font-weight:800;color:#b9cbe6}
+.ticket-top b{font-size:21px;font-weight:900}
+.ticket-top .ref{text-align:right}.ticket-top .ref b{color:var(--yellow);letter-spacing:1px}
+.ticket-body{padding:20px 22px}
+.ticket-route{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.ticket-route .city b{display:block;font-size:26px;font-weight:900;color:var(--navy);line-height:1.1}
+.ticket-route .city span{font-size:12.5px;color:var(--muted);font-weight:700}
+.ticket-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;border-top:1px dashed var(--line);padding-top:16px}
+.ticket-grid small{display:block;font-size:10.5px;letter-spacing:1.4px;font-weight:800;color:var(--muted)}
+.ticket-grid b{color:var(--navy);font-size:15.5px}
+.barcode{height:56px;margin:20px 22px 6px;background:repeating-linear-gradient(90deg,var(--navy) 0 3px,#fff 3px 6px,var(--navy) 6px 7px,#fff 7px 12px,var(--navy) 12px 16px,#fff 16px 19px)}
+.ticket-foot{text-align:center;color:var(--muted);font-size:12.5px;font-weight:700;padding:0 22px 20px}
+@media(min-width:640px){
+  .sheet{inset:24px 0 0 0;border-radius:28px 28px 0 0}
+  .sheet-hero{height:250px;margin:0 -14px}
+  .form-grid{grid-template-columns:1fr 1fr}
+  .sheet-actions{grid-template-columns:1fr 1.4fr}
+  .sheet-actions .btn:only-child{grid-column:1/-1}
+  .ticket-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="logo" href="#top" aria-label="Moon Travel home">
+      <span class="logo-badge" aria-hidden="true">&#9790;</span>
+      <span><b>MOON <span>TRAVEL</span></b><small>KARACHI</small></span>
+    </a>
+    <nav class="topnav" aria-label="Main">
+      <a href="#search">Flights</a><a href="#tours">Tours</a>
+      <a href="#umrah">Umrah</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a>
+    </nav>
+    <div class="top-actions">
+      <a class="phone" href="tel:+923092089582"><small>CALL US</small>0309-2089582</a>
+      <a class="btn btn-wa" href="https://wa.me/923092089582?text=Assalam-o-Alaikum%20Moon%20Travel!%20I%20need%20booking%20information." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <span class="hero-tag"><i></i> Karachi to all of Pakistan</span>
+    <h1>Fly, Ride, Travel — <span class="y">Pakistan and Beyond</span></h1>
+    <p class="sub">PIA, AirSial and Fly Jinnah flights, Daewoo luxury coaches, Green Line trains — plus packages from Hunza tours to Umrah. Every booking on one WhatsApp number.</p>
+
+    <div class="searchbox" id="search">
+      <div class="tabs" role="tablist" aria-label="Travel type">
+        <button class="tab" role="tab" data-mode="flights" aria-selected="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 15.5v-2l-8.5-5V3.2a1.2 1.2 0 0 0-2.4 0v5.3l-8.5 5v2l8.5-2.6v5l-2.3 1.7v1.6l3.5-1 3.5 1v-1.6L13 17.9v-5l8.5 2.6z"/></svg>
+          FLIGHTS</button>
+        <button class="tab" role="tab" data-mode="coach" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 16c0 .9.4 1.7 1 2.2V20a1 1 0 0 0 2 0v-1h10v1a1 1 0 0 0 2 0v-1.8c.6-.5 1-1.3 1-2.2V6c0-3.3-2.7-5-8-5S4 2.7 4 6v10zm3.5 1.5A1.5 1.5 0 1 1 9 16a1.5 1.5 0 0 1-1.5 1.5zm9 0A1.5 1.5 0 1 1 18 16a1.5 1.5 0 0 1-1.5 1.5zM5.6 6C6 4.4 7.6 3.6 12 3.6s6 .8 6.4 2.4l.4 4.4H5.2L5.6 6z"/></svg>
+          COACH</button>
+        <button class="tab" role="tab" data-mode="train" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.7 2 6 4.7 6 8v6.5C6 16.4 7.6 18 9.5 18L7 21.5V22h2.2l2.3-3h1L14.8 22H17v-.5L14.5 18c1.9 0 3.5-1.6 3.5-3.5V8c0-3.3-2.7-6-6-6zM8 15.5A1.5 1.5 0 1 1 9.5 14 1.5 1.5 0 0 1 8 15.5zM16 15.5A1.5 1.5 0 1 1 17.5 14 1.5 1.5 0 0 1 16 15.5zM8.2 11L9 5.5h6L15.8 11H8.2z"/></svg>
+          TRAIN</button>
+      </div>
+      <form class="fields" id="searchForm">
+        <div class="route-row">
+          <div class="field"><label for="fromCity">FROM</label><select id="fromCity"></select></div>
+          <button type="button" class="swap" id="swapBtn" aria-label="Swap cities">&#8646;</button>
+          <div class="field"><label for="toCity">TO</label><select id="toCity"></select></div>
+        </div>
+        <div class="field"><label for="travelDate">DATE</label><input type="date" id="travelDate" required></div>
+        <div class="field"><label for="passengers">PASSENGERS</label>
+          <select id="passengers">
+            <option value="1">1 Passenger</option><option value="2">2 Passengers</option>
+            <option value="3">3 Passengers</option><option value="4">4 Passengers</option>
+            <option value="5">5 Passengers</option><option value="6">6 Passengers</option>
+          </select></div>
+        <button class="btn btn-yellow search-btn" type="submit" id="searchBtn">Search Flights</button>
+      </form>
+    </div>
+
+    <div class="hero-points">
+      <span><b>&#10003;</b> Booking confirmed on WhatsApp</span>
+      <span><b>&#10003;</b> No hidden charges</span>
+      <span><b>&#10003;</b> Mon–Sat, 10 AM – 10 PM</span>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="wrap stats-in">
+    <div class="stat"><b>4</b><span>Airlines</span></div>
+    <div class="stat"><b>3</b><span>Coach Companies</span></div>
+    <div class="stat"><b>4</b><span>Northern Tours</span></div>
+    <div class="stat"><b>1</b><span>WhatsApp Booking</span></div>
+  </div>
+</div>
+
+<main>
+  <section id="resultsSection">
+    <div class="wrap">
+      <div class="results-meta">
+        <h3 id="resultsTitle">Karachi to Lahore — Flights</h3>
+        <span class="chip y" id="resultsDate"></span>
+        <span class="chip" id="resultsCount"></span>
+      </div>
+      <div class="results" id="results"></div>
+      <p class="note">Tap any flight, coach or train to see live-style seat availability, pick your seats and get your ticket. Sample timings, seats and prices — final booking confirmed on WhatsApp.</p>
+    </div>
+  </section>
+
+  <section id="tours">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kick">Tour Packages</span>
+        <h2>Mountain trips, <span class="y">zero tension</span></h2>
+        <p>Hotel, transport and guide included in every package. Family trip or a friends group — give us the date, we handle the rest.</p>
+      </div>
+      <div class="tours" id="tourGrid"></div>
+    </div>
+  </section>
+
+  <section id="umrah">
+    <div class="wrap">
+      <div class="umrah reveal">
+        <img class="bg" src="assets/photo-02.jpg" alt="Kaaba in Masjid al-Haram, Makkah at night">
+        <div class="umrah-shade" aria-hidden="true"></div>
+        <div class="umrah-in">
+          <span class="kick">UMRAH PACKAGE</span>
+          <h2>15 Days Umrah — Makkah &amp; Madinah</h2>
+          <p>Visa, return ticket, a hotel near the Haram and ziyarat — all in one package, so you can focus only on your ibadah.</p>
+          <ul>
+            <li><b>&#10003;</b> 15 days — both Makkah and Madinah</li>
+            <li><b>&#10003;</b> Hotel near the Haram, walking distance</li>
+            <li><b>&#10003;</b> Visa + return air ticket included</li>
+            <li><b>&#10003;</b> Airport transfers and ziyarat included</li>
+          </ul>
+          <div class="umrah-price">
+            <div class="p"><span>PER PERSON &middot; SAMPLE PRICE</span><b>Rs 285,000</b></div>
+            <button type="button" class="btn btn-yellow" id="umrahBtn">Check Dates &amp; Book</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kick">Gallery</span>
+        <h2>A glimpse of <span class="y">the journey</span></h2>
+        <p>Clouds from the plane window, cold mountain air, and Pakistan rolling past the train window.</p>
+      </div>
+      <div class="gallery">
+        <figure class="g-item tilt reveal"><img src="assets/photo-01.jpg" alt="Airplane wing above clouds at sunset" loading="lazy"><figcaption>Above the clouds<small>Flight window view</small></figcaption></figure>
+        <figure class="g-item tilt reveal"><img src="assets/photo-03.jpg" alt="Hunza Valley mountains at dawn" loading="lazy"><figcaption>Hunza Valley<small>Gilgit-Baltistan</small></figcaption></figure>
+        <figure class="g-item tilt reveal"><img src="assets/photo-04.jpg" alt="Green Pakistan Railways train" loading="lazy"><figcaption>Pakistan Railways<small>Green Line route</small></figcaption></figure>
+        <figure class="g-item tilt reveal"><img src="assets/photo-05.jpg" alt="Lake Saif-ul-Malook in Naran" loading="lazy"><figcaption>Saif-ul-Malook<small>Naran, Kaghan</small></figcaption></figure>
+        <figure class="g-item tilt reveal"><img src="assets/photo-06.jpg" alt="Travelers inside a bright airport terminal" loading="lazy"><figcaption>Airport Terminal<small>Departure lounge</small></figcaption></figure>
+        <figure class="g-item tilt reveal"><img src="assets/photo-07.jpg" alt="Luxury coach bus on a highway at sunset" loading="lazy"><figcaption>Luxury Coach<small>Motorway journey</small></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kick">Customer Reviews</span>
+        <h2>What travellers <span class="y">say</span></h2>
+      </div>
+      <div class="reviews">
+        <article class="review tilt reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"My PIA ticket from Karachi to Lahore was confirmed right on WhatsApp. The rate was exactly what the website showed — no extra charges."</p>
+          <div class="reviewer"><span class="avatar">A</span><span><b>Ahmed Raza</b><span>Karachi — Flight booking</span></span></div>
+        </article>
+        <article class="review tilt reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"We took the Hunza tour with family. Hotel, vehicle and guide were all on time. The kids loved Attabad Lake. We will go again, InshaAllah."</p>
+          <div class="reviewer"><span class="avatar">F</span><span><b>Fatima Khan</b><span>Lahore — Hunza tour</span></span></div>
+        </article>
+        <article class="review tilt reveal">
+          <div class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+          <p>"In the Umrah package the hotel really was near the Haram — we could walk there. Moon Travel handled all the visa and ticket work."</p>
+          <div class="reviewer"><span class="avatar">M</span><span><b>Muhammad Iqbal</b><span>Karachi — Umrah package</span></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>
+      <a class="logo" href="#top" style="color:#fff">
+        <span class="logo-badge" aria-hidden="true">&#9790;</span>
+        <span><b>MOON <span>TRAVEL</span></b><small>KARACHI</small></span>
+      </a>
+      <p style="margin-top:16px">Flights, luxury coaches, train tickets, northern tours and Umrah packages — from Karachi to all of Pakistan and beyond.</p>
+    </div>
+    <div>
+      <h4>Book Now</h4>
+      <ul class="foot-links">
+        <li><a href="#search">Flight Search</a></li>
+        <li><a href="#tours">Tour Packages</a></li>
+        <li><a href="#umrah">Umrah Package</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Timings</h4>
+      <p>Monday – Saturday<br>10:00 AM – 10:00 PM<br><br>Sunday: message us on WhatsApp and we will reply.</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Moon Travel, Karachi<br>Phone / WhatsApp:<br>
+      <a href="https://wa.me/923092089582" target="_blank" rel="noopener" style="color:var(--yellow);font-weight:800;text-decoration:none;display:inline-flex;padding:9px 0;min-height:36px;align-items:center">0309-2089582</a></p>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>&copy; 2026 <b>Moon Travel, Karachi</b></span>
+    <span>Built by <b>Uzair Ahmed</b></span>
+    <span>Plane photos: Wikimedia Commons</span>
+    <span>Sample timings &amp; prices — final booking is confirmed on WhatsApp.</span>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/923092089582?text=Assalam-o-Alaikum%20Moon%20Travel!%20I%20need%20booking%20information."
+   target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.6 1.9 6.5L4 29l7.8-2c1.3.7 2.7 1 4.2 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm5.9 16.9c-.3.8-1.6 1.5-2.2 1.6-.6 0-1.3.3-4.3-.9-3.6-1.5-5.9-5.1-6.1-5.3-.2-.3-1.4-1.9-1.4-3.7s.9-2.6 1.2-3c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.4.4-.1.8.2.4 1 1.7 2.2 2.8 1.5 1.4 2.8 1.8 3.2 2 .4.2.6.2.9-.1l1.2-1.4c.3-.4.6-.3 1-.2l2.7 1.3c.4.2.7.3.8.5 0 .1 0 .8-.3 1.5z"/></svg>
+</a>
+
+<div class="sheet-overlay" id="sheetOverlay" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="sheet" id="sheet">
+    <div class="sheet-in" id="sheetContent"></div>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   MOON TRAVEL — EDITABLE DATA
+   Prices, timings, tours sab yahan se badlein.
+   Route key format: "From|To" (reverse route khud ban jata hai)
+   dur = safar minutes mein, price = PKR per person (sample)
+   ============================================================ */
+var DATA = {
+  whatsapp: "923092089582",
+  cities: ["Karachi","Lahore","Islamabad","Multan","Peshawar","Faisalabad"],
+  companies: {
+    flights: [
+      {name:"PIA",        img:"assets/photo-08.jpg",       alt:"PIA Boeing 777 airplane in flight",        time:"07:00", priceAdd:1500, seats:9},
+      {name:"AirSial",    img:"assets/photo-09.jpg",   alt:"AirSial Airbus A320 airplane on runway",  time:"09:30", priceAdd:0,    seats:14},
+      {name:"Fly Jinnah", img:"assets/photo-10.jpg", alt:"Fly Jinnah A320neo airplane in flight",   time:"13:15", priceAdd:-1200,seats:6},
+      {name:"Airblue",    img:"assets/photo-11.jpg",   alt:"Airblue Airbus A320 airplane in flight",  time:"18:45", priceAdd:600,  seats:11}
+    ],
+    coach: [
+      {name:"Daewoo Express", img:"assets/photo-07.jpg",  alt:"Luxury coach bus on highway at sunset", time:"08:00", priceAdd:600,  seats:8,  cls:"Business Class"},
+      {name:"Faisal Movers",  img:"assets/photo-12.jpg", alt:"Silver luxury coach bus on highway",    time:"21:00", priceAdd:0,    seats:17, cls:"Executive"},
+      {name:"Skyways",        img:"assets/photo-07.jpg",  alt:"Luxury coach bus on highway",           time:"23:30", priceAdd:-400, seats:21, cls:"Standard"}
+    ],
+    train: [
+      {name:"Green Line", img:"assets/photo-04.jpg",  alt:"Green Pakistan Railways train",          time:"22:00", priceAdd:2200, seats:12, cls:"AC Business"},
+      {name:"Tezgam",     img:"assets/photo-13.jpg", alt:"Pakistan Railways locomotive at station",time:"17:30", priceAdd:0,    seats:26, cls:"Economy"},
+      {name:"Khyber Mail",img:"assets/photo-04.jpg",  alt:"Green Pakistan Railways passenger train",time:"22:15", priceAdd:-600, seats:34, cls:"Economy"}
+    ]
+  },
+  routes: {
+    "Karachi|Lahore":      {flights:{dur:115,price:24500}, coach:{dur:960, price:6500}, train:{dur:1140,price:5200}},
+    "Karachi|Islamabad":   {flights:{dur:130,price:27500}, coach:{dur:1080,price:7200}, train:{dur:1260,price:5800}},
+    "Lahore|Islamabad":    {flights:{dur:60, price:16500}, coach:{dur:300, price:2800}, train:{dur:330, price:2100}},
+    "Karachi|Multan":      {flights:{dur:90, price:19500}, coach:{dur:660, price:4500}, train:{dur:720, price:3600}},
+    "Islamabad|Peshawar":  {flights:{dur:55, price:14500}, coach:{dur:150, price:1600}, train:{dur:240, price:1200}},
+    "Lahore|Multan":       {flights:{dur:60, price:15500}, coach:{dur:300, price:2400}, train:{dur:330, price:1700}},
+    "Lahore|Faisalabad":   {flights:{dur:50, price:13500}, coach:{dur:150, price:1400}, train:{dur:180, price:900}},
+    "Karachi|Peshawar":    {flights:{dur:150,price:29500}, coach:{dur:1260,price:8200}, train:{dur:1440,price:6400}}
+  },
+  tours: [
+    {name:"Hunza Valley", img:"assets/photo-03.jpg",  alt:"Hunza Valley mountains at dawn", days:"5 Days / 4 Nights", price:48500,
+     desc:"Karimabad, Attabad Lake, Passu Cones and the road to Khunjerab Pass, with the whole valley spread below Baltit Fort.",
+     tags:["Hotel included","Attabad Lake","Khunjerab Pass"]},
+    {name:"Swat Valley", img:"assets/photo-14.jpg",   alt:"River Swat flowing through green mountains", days:"4 Days / 3 Nights", price:36500,
+     desc:"Mingora, the Malam Jabba chairlift and the cool air of Kalam. Tea by the River Swat is a must.",
+     tags:["Hotel included","Malam Jabba","Kalam"]},
+    {name:"Naran & Kaghan", img:"assets/photo-05.jpg", alt:"Lake Saif-ul-Malook surrounded by mountains", days:"4 Days / 3 Nights", price:39800,
+     desc:"Lake Saif-ul-Malook, Babusar Top and the Kunhar River — jeep rides and mountain roads you will remember.",
+     tags:["Hotel included","Saif-ul-Malook","Babusar Top"]},
+    {name:"Murree & Nathia Gali", img:"assets/photo-15.jpg", alt:"Pine forest hills of Murree", days:"3 Days / 2 Nights", price:24500,
+     desc:"A stroll on Mall Road, the Patriata chairlift and the pine forests of Nathia Gali. Perfect for a weekend.",
+     tags:["Hotel included","Mall Road","Chairlift"]}
+  ]
+};
+
+/* ---------------- helpers ---------------- */
+function $(s){return document.querySelector(s)}
+function fmt(n){return "Rs " + n.toLocaleString("en-PK")}
+function addMinutes(time, mins){
+  var p = time.split(":"), total = (+p[0])*60 + (+p[1]) + mins;
+  var days = Math.floor(total/1440), t = total % 1440;
+  var h = Math.floor(t/60), m = t % 60;
+  var ap = h >= 12 ? "PM" : "AM", h12 = h % 12 || 12;
+  return {label: h12 + ":" + String(m).padStart(2,"0") + " " + ap, plus: days ? "+"+days+" day" : ""};
+}
+function fmtTime(time){ return addMinutes(time,0).label; }
+function fmtDur(mins){
+  var h = Math.floor(mins/60), m = mins % 60;
+  return h + "h" + (m ? " " + m + "m" : "");
+}
+function waLink(msg){ return "https://wa.me/" + DATA.whatsapp + "?text=" + encodeURIComponent(msg); }
+function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]}); }
+
+/* ---------------- state + search ---------------- */
+var mode = "flights";
+var modeLabel = {flights:"Flights", coach:"Coach", train:"Train"};
+var modeSingular = {flights:"Flight", coach:"Coach", train:"Train"};
+
+var fromSel = $("#fromCity"), toSel = $("#toCity");
+DATA.cities.forEach(function(c){
+  fromSel.add(new Option(c,c)); toSel.add(new Option(c,c));
+});
+fromSel.value = "Karachi"; toSel.value = "Lahore";
+
+var dateInput = $("#travelDate");
+var today = new Date(), tomorrow = new Date(Date.now() + 864e5);
+function iso(d){ return d.toISOString().slice(0,10); }
+dateInput.min = iso(today); dateInput.value = iso(tomorrow);
+
+document.querySelectorAll(".tab").forEach(function(tab){
+  tab.addEventListener("click", function(){
+    document.querySelectorAll(".tab").forEach(function(t){ t.setAttribute("aria-selected","false"); });
+    tab.setAttribute("aria-selected","true");
+    mode = tab.dataset.mode;
+    $("#searchBtn").textContent = "Search " + modeLabel[mode];
+    renderResults(false);
+  });
+});
+$("#swapBtn").addEventListener("click", function(){
+  var v = fromSel.value; fromSel.value = toSel.value; toSel.value = v;
+});
+$("#searchForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  renderResults(true);
+});
+
+function routeData(from, to){
+  return DATA.routes[from+"|"+to] || DATA.routes[to+"|"+from] || null;
+}
+
+function renderResults(scroll){
+  var from = fromSel.value, to = toSel.value;
+  var pax = +$("#passengers").value;
+  var dateVal = dateInput.value || iso(tomorrow);
+  var dateNice = new Date(dateVal + "T12:00:00").toLocaleDateString("en-GB",
+    {weekday:"short", day:"numeric", month:"short", year:"numeric"});
+  $("#resultsTitle").textContent = from + " to " + to + " — " + modeLabel[mode];
+  $("#resultsDate").textContent = dateNice + " · " + pax + (pax>1 ? " passengers" : " passenger");
+
+  var box = $("#results"), route = routeData(from,to);
+  if (from === to || !route){
+    $("#resultsCount").textContent = "Route on request";
+    box.innerHTML =
+      '<div class="empty"><h3>This route is not listed yet</h3>' +
+      '<p>' + esc(from) + ' to ' + esc(to) + ' by ' + modeLabel[mode].toLowerCase() +
+      ' — we will share timings and rates on WhatsApp. Message us and we will reply soon.</p>' +
+      '<a class="btn btn-wa" target="_blank" rel="noopener" href="' +
+      waLink("Assalam-o-Alaikum Moon Travel! I need a " + from + " to " + to + " " +
+             modeSingular[mode] + " booking. Date: " + dateNice +
+             ", Passengers: " + pax + ". Please share timings and price.") +
+      '">Ask on WhatsApp</a></div>';
+  } else {
+    var r = route[mode];
+    var items = DATA.companies[mode].map(function(co){
+      var price = Math.max(500, r.price + co.priceAdd);
+      var arr = addMinutes(co.time, r.dur);
+      return {co:co, price:price, arr:arr};
+    }).sort(function(a,b){ return a.price - b.price; });
+
+    $("#resultsCount").textContent = items.length + " options found";
+    lastSearch = {mode:mode, from:from, to:to, date:dateVal, pax:pax, dur:r.dur, items:items};
+    box.innerHTML = items.map(function(it, i){
+      var co = it.co;
+      var av = availability(mode, co.name, from, to, dateVal);
+      it.avail = av;
+      var pillCls = av.left === 0 ? "full" : (av.left <= 8 ? "low" : "");
+      var pillTxt = av.left === 0 ? "FULL — try another date"
+        : av.left <= 8 ? "Only " + av.left + " seats left"
+        : av.left + " seats available";
+      var extra = (mode !== "flights" && co.cls ? co.cls + " · " : "") + pillTxt;
+      return '<article class="result tilt" data-book-card="' + i + '" tabindex="0" role="button" aria-label="View seats and book ' + esc(co.name) + '">' +
+        '<div class="result-photo"><img src="' + co.img + '" alt="' + esc(co.alt) + '" loading="lazy">' +
+          '<span class="seats">' + esc(extra) + '</span>' +
+          '<span class="co">' + esc(co.name) + (i===0 ? ' · Lowest fare' : '') + '</span></div>' +
+        '<div class="result-body">' +
+          '<div class="times">' +
+            '<div class="time"><b>' + fmtTime(co.time) + '</b><span>' + esc(from) + '</span></div>' +
+            '<div class="track"><div class="dur">' + fmtDur(r.dur) + '</div><div class="line"></div>' +
+              '<div class="mode">' + modeSingular[mode] + (co.cls && mode!=="flights" ? " · " + esc(co.cls) : "") + '</div></div>' +
+            '<div class="time" style="text-align:right"><b>' + it.arr.label + '</b><span>' + esc(to) +
+              (it.arr.plus ? ' <b style="color:#e79a00">' + it.arr.plus + '</b>' : '') + '</span></div>' +
+          '</div>' +
+          '<div class="result-foot">' +
+            '<div class="price"><small>SAMPLE PRICE</small><b>' + fmt(it.price) + '</b> <span class="per">/ person</span>' +
+            (pax>1 ? '<div class="per">' + pax + ' passengers total: <b style="color:var(--navy)">' + fmt(it.price*pax) + '</b></div>' : '') +
+            '<div style="margin-top:8px"><span class="avail-pill ' + pillCls + '"><i></i>' + esc(pillTxt) + '</span></div>' +
+            '</div>' +
+            '<button type="button" class="btn btn-navy" data-book="' + i + '">' + (av.left===0 ? "Check Other Dates" : "View Seats") + '</button>' +
+          '</div>' +
+        '</div></article>';
+    }).join("");
+  }
+  attachTilt(box);
+  if (scroll) $("#resultsSection").scrollIntoView({behavior:"smooth", block:"start"});
+}
+
+/* ---------------- tours ---------------- */
+$("#tourGrid").innerHTML = DATA.tours.map(function(t, ti){
+  return '<article class="tour tilt reveal" data-tour-card="' + ti + '" tabindex="0" role="button" aria-label="Check dates and book ' + esc(t.name) + '">' +
+    '<div class="tour-photo"><img src="' + t.img + '" alt="' + esc(t.alt) + '" loading="lazy">' +
+      '<span class="days">' + esc(t.days) + '</span></div>' +
+    '<div class="tour-body"><h3>' + esc(t.name) + '</h3><p>' + esc(t.desc) + '</p>' +
+      '<div class="tour-tags">' + t.tags.map(function(x){return "<span>"+esc(x)+"</span>"}).join("") + '</div>' +
+      '<div class="tour-foot"><div class="price"><span class="sample">SAMPLE PRICE</span>' +
+        '<b style="display:block">' + fmt(t.price) + '</b><span class="per">per person</span></div>' +
+        '<button type="button" class="btn btn-yellow" style="margin-left:auto" data-tour="' + ti + '">Check Dates</button>' +
+      '</div></div></article>';
+}).join("");
+
+/* ---------------- 3D tilt ---------------- */
+var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function attachTilt(scope){
+  if (reduceMotion) return;
+  scope.querySelectorAll(".tilt").forEach(function(el){
+    if (el.dataset.tilt) return; el.dataset.tilt = "1";
+    el.addEventListener("pointermove", function(e){
+      var r = el.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width - .5;
+      var y = (e.clientY - r.top) / r.height - .5;
+      el.style.transform = "perspective(900px) rotateX(" + (-y*7).toFixed(2) + "deg) rotateY(" +
+        (x*9).toFixed(2) + "deg) translateY(-4px)";
+      el.style.boxShadow = "0 26px 48px rgba(7,28,58,.24)";
+    });
+    el.addEventListener("pointerleave", function(){
+      el.style.transform = ""; el.style.boxShadow = "";
+    });
+  });
+}
+attachTilt(document);
+
+/* ---------------- parallax + reveal ---------------- */
+if (!reduceMotion){
+  var heroBg = $("#heroBg"), ticking = false;
+  window.addEventListener("scroll", function(){
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function(){
+      var y = window.scrollY;
+      if (y < 900) heroBg.style.transform = "translateY(" + (y * .32) + "px)";
+      ticking = false;
+    });
+  }, {passive:true});
+}
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+  });
+}, {threshold:.12});
+document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+
+/* ============================================================
+   BOOKING ENGINE — availability, seat map, ticket
+   Seats/availability are SAMPLE data generated per company +
+   route + date, so changing the date changes the seat map:
+   some dates have many seats, some few, some are full.
+   ============================================================ */
+var lastSearch = null;
+var bk = null;
+
+function hashStr(s){
+  var h = 2166136261;
+  for (var i=0;i<s.length;i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return Math.abs(h);
+}
+function layoutFor(m){
+  if (m === "flights") return {rows:14, cols:["A","B","C","D","E","F"], aisleAfter:3, front:"COCKPIT"};
+  if (m === "coach")   return {rows:11, cols:["A","B","C","D"], aisleAfter:2, front:"DRIVER"};
+  return {rows:12, cols:["A","B","C","D"], aisleAfter:2, front:"ENGINE SIDE"};
+}
+function seatExtra(m, row, col, lay){
+  var extra = 0, type = "Standard";
+  var isWindow = (col === lay.cols[0] || col === lay.cols[lay.cols.length-1]);
+  var isAisle = (col === lay.cols[lay.aisleAfter-1] || col === lay.cols[lay.aisleAfter]);
+  if (isWindow){ type = "Window"; extra += m==="flights" ? 1500 : (m==="train" ? 400 : 300); }
+  else if (isAisle && m === "flights"){ type = "Aisle"; extra += 500; }
+  if (m === "flights" && row <= 2){ type += " · Extra legroom"; extra += 2000; }
+  if (m === "coach" && row === 1){ type += " · Front row"; extra += 500; }
+  return {extra:extra, type:type, window:isWindow};
+}
+function availability(m, company, from, to, dateVal){
+  var lay = layoutFor(m);
+  var seed = m + "|" + company + "|" + from + "|" + to + "|" + dateVal;
+  var h = hashStr(seed);
+  var full = (h % 13 === 0);
+  var occupancy = full ? 100 : 28 + (h % 62); /* 28%–89% booked */
+  var booked = {}, left = 0, total = lay.rows * lay.cols.length;
+  for (var r=1;r<=lay.rows;r++) for (var c=0;c<lay.cols.length;c++){
+    var id = r + lay.cols[c];
+    var isBooked = full || (hashStr(seed + "|" + id) % 100) < occupancy;
+    booked[id] = isBooked;
+    if (!isBooked) left++;
+  }
+  return {booked:booked, left:left, total:total, full:left===0, occupancy:occupancy};
+}
+function niceDate(dateVal){
+  return new Date(dateVal + "T12:00:00").toLocaleDateString("en-GB",
+    {weekday:"short", day:"numeric", month:"short", year:"numeric"});
+}
+function shiftDate(dateVal, days){
+  var d = new Date(dateVal + "T12:00:00"); d.setDate(d.getDate() + days);
+  return d.toISOString().slice(0,10);
+}
+
+/* ---------- sheet open/close ---------- */
+var overlay = $("#sheetOverlay"), sheetEl = $("#sheet"), sheetContent = $("#sheetContent");
+function openSheet(html, keepScroll){
+  var prevScroll = sheetEl.scrollTop;
+  sheetContent.innerHTML = html;
+  overlay.classList.add("open");
+  document.body.style.overflow = "hidden";
+  sheetEl.scrollTop = keepScroll ? prevScroll : 0;
+}
+function closeSheet(){
+  overlay.classList.remove("open");
+  document.body.style.overflow = "";
+  bk = null;
+}
+overlay.addEventListener("click", function(e){ if (e.target === overlay) closeSheet(); });
+document.addEventListener("keydown", function(e){ if (e.key === "Escape" && overlay.classList.contains("open")) closeSheet(); });
+sheetContent.addEventListener("click", function(e){
+  if (e.target.closest("[data-close]")) closeSheet();
+});
+
+function sheetHero(img, alt, kick, title, sub){
+  return '<div class="sheet-hero"><img src="' + img + '" alt="' + esc(alt) + '">' +
+    '<div class="shade"></div>' +
+    '<button type="button" class="sheet-close" data-close aria-label="Close">&times;</button>' +
+    '<div class="cap"><small>' + esc(kick) + '</small><h3 id="sheetTitle">' + esc(title) + '</h3><p>' + esc(sub) + '</p></div></div>';
+}
+function stepsBar(step){
+  var labels = ["<b>1</b> Availability", "<b>2</b> Your details", "<b>3</b> Ticket"];
+  return '<div class="steps">' + labels.map(function(l,i){
+    return '<span class="' + (i < step ? "on" : "") + '">' + l + '</span>';
+  }).join("") + '</div>';
+}
+function passengerForm(){
+  return '<div class="panel"><h4>Passenger details</h4>' +
+    '<p class="hint">Ticket isi naam par banegi. WhatsApp number woh dein jis par ticket bhejni hai.</p>' +
+    '<div class="form-grid">' +
+      '<div><label for="bkName">FULL NAME</label><input id="bkName" type="text" autocomplete="name" placeholder="e.g. Ahmed Raza" value="' + esc(bk.name||"") + '"></div>' +
+      '<div><label for="bkPhone">WHATSAPP NUMBER</label><input id="bkPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 0300 1234567" value="' + esc(bk.phone||"") + '"></div>' +
+    '</div><div class="form-err" id="bkErr" style="margin-top:13px"></div></div>';
+}
+function captureForm(){
+  var n = $("#bkName"), p = $("#bkPhone");
+  if (n) bk.name = n.value; if (p) bk.phone = p.value;
+}
+function showErr(msg){
+  var e = $("#bkErr"); if (!e) return;
+  e.textContent = msg; e.classList.add("show");
+  e.scrollIntoView({behavior:"smooth", block:"center"});
+}
+function validPassenger(){
+  captureForm();
+  if (!bk.name || bk.name.trim().length < 3){ showErr("Please enter the passenger's full name."); return false; }
+  var digits = (bk.phone||"").replace(/\D/g,"");
+  if (digits.length < 10){ showErr("Please enter a correct WhatsApp number (at least 10 digits)."); return false; }
+  return true;
+}
+function makeRef(seed){
+  return "MT-" + (hashStr(seed + Date.now()) % 900000 + 100000);
+}
+
+/* ---------- travel booking (flight / coach / train) ---------- */
+function openTravel(idx){
+  var it = lastSearch.items[idx]; if (!it) return;
+  bk = {kind:"travel", idx:idx, mode:lastSearch.mode, from:lastSearch.from, to:lastSearch.to,
+        date:lastSearch.date, pax:lastSearch.pax, dur:lastSearch.dur, item:it, seats:[], name:"", phone:""};
+  renderTravel();
+}
+function travelTotals(){
+  var lay = layoutFor(bk.mode), base = bk.item.price, extras = 0, lines = [];
+  bk.seats.forEach(function(id){
+    var row = parseInt(id,10), col = id.slice(String(row).length);
+    var ex = seatExtra(bk.mode, row, col, lay);
+    extras += ex.extra;
+    lines.push({id:id, type:ex.type, extra:ex.extra, price:base + ex.extra});
+  });
+  return {base:base, extras:extras, lines:lines, total:lines.reduce(function(s,l){return s+l.price},0)};
+}
+function renderTravel(){
+  var co = bk.item.co, lay = layoutFor(bk.mode);
+  var av = availability(bk.mode, co.name, bk.from, bk.to, bk.date);
+  bk.avail = av;
+  bk.seats = bk.seats.filter(function(id){ return !av.booked[id]; }).slice(0, bk.pax);
+  var arr = addMinutes(co.time, bk.dur);
+  var t = travelTotals();
+
+  var chips = "";
+  for (var d=0; d<7; d++){
+    var dv = shiftDate(bk.date, d) === bk.date ? bk.date : null;
+    var dateVal = shiftDate(lastSearch.date, d);
+    /* chips always start from the searched date; selected may be one of them */
+    var a2 = availability(bk.mode, co.name, bk.from, bk.to, dateVal);
+    var dt = new Date(dateVal + "T12:00:00");
+    var leftCls = a2.left===0 ? "full" : (a2.left<=8 ? "low" : "");
+    var leftTxt = a2.left===0 ? "FULL" : a2.left + " seats left";
+    chips += '<button type="button" class="date-chip' + (dateVal===bk.date ? " sel" : "") + '" data-date="' + dateVal + '">' +
+      '<span>' + dt.toLocaleDateString("en-GB",{weekday:"short"}) + '</span><b>' +
+      dt.toLocaleDateString("en-GB",{day:"numeric",month:"short"}) + '</b>' +
+      '<span class="left ' + leftCls + '">' + leftTxt + '</span></button>';
+  }
+
+  var seatMap = "";
+  if (av.full){
+    seatMap = '<div class="full-note">This ' + modeSingular[bk.mode].toLowerCase() + ' is <b>FULL</b> on ' +
+      esc(niceDate(bk.date)) + '. Upar wali tareekhon mein se koi aur din chunein — har din ki availability alag hai.</div>';
+  } else {
+    var rows = "";
+    for (var r=1;r<=lay.rows;r++){
+      rows += '<div class="seat-row"><span class="rno">' + r + '</span>';
+      for (var c=0;c<lay.cols.length;c++){
+        if (c === lay.aisleAfter) rows += '<span class="aisle">|</span>';
+        var id = r + lay.cols[c], ex = seatExtra(bk.mode, r, lay.cols[c], lay);
+        var cls = "seat" + (ex.window ? " win" : "") + (av.booked[id] ? " booked" : "") +
+                  (bk.seats.indexOf(id) > -1 ? " selected" : "");
+        rows += '<button type="button" class="' + cls + '" data-seat="' + id + '"' +
+          (av.booked[id] ? " disabled" : "") + ' aria-label="Seat ' + id + " " + esc(ex.type) +
+          (av.booked[id] ? " booked" : " available") + '">' + lay.cols[c] + '</button>';
+      }
+      rows += '<span class="rno">' + r + '</span></div>';
+    }
+    seatMap = '<div class="legend"><span class="lg-av"><i></i>Available</span>' +
+      '<span class="lg-bk"><i></i>Booked</span><span class="lg-sel"><i></i>Your seat</span>' +
+      '<span>Window seat +' + fmt(bk.mode==="flights"?1500:(bk.mode==="train"?400:300)).replace("Rs ","Rs ") + '</span></div>' +
+      '<div class="cabin ' + bk.mode + '"><div class="cabin-front">&#9650; ' + lay.front + '</div>' + rows + '</div>' +
+      '<p class="hint" style="text-align:center;margin-top:14px" id="seatHint">' +
+      (bk.seats.length ? "Selected: <b>" + bk.seats.join(", ") + "</b> (" + bk.seats.length + " of " + bk.pax + ")"
+                       : "Tap " + bk.pax + (bk.pax>1 ? " seats" : " seat") + " to select — green seats are available.") + '</p>';
+  }
+
+  var summary = '<div class="panel"><h4>Price summary</h4><div class="summary-lines">' +
+    '<div><span>' + esc(co.name) + ' · ' + esc(bk.from) + ' to ' + esc(bk.to) + '</span><b>' + fmt(t.base) + ' / person</b></div>' +
+    (t.lines.length ? t.lines.map(function(l){
+      return '<div><span>Seat ' + l.id + ' · ' + esc(l.type) + '</span><b>' + fmt(l.price) + '</b></div>';
+    }).join("") : '<div><span>Seats</span><b>Not selected yet</b></div>') +
+    '<div class="total"><span>Total (' + bk.pax + (bk.pax>1?" passengers":" passenger") + ')</span><b>' +
+      (t.lines.length === bk.pax ? fmt(t.total) : fmt(t.base * bk.pax) + " +") + '</b></div>' +
+    '</div><p class="hint" style="margin:12px 0 0">Sample fare. Window / extra-legroom seats cost a little more, jaisay asal booking mein hota hai.</p></div>';
+
+  openSheet(
+    sheetHero(co.img, co.alt, modeSingular[bk.mode].toUpperCase() + " BOOKING", co.name,
+      bk.from + " to " + bk.to + " · " + niceDate(bk.date)) +
+    stepsBar(2) +
+    '<div class="panel"><h4>' + fmtTime(co.time) + ' ' + esc(bk.from) + ' &rarr; ' + arr.label + ' ' + esc(bk.to) +
+      (arr.plus ? ' <span style="color:#e79a00;font-size:14px">(' + arr.plus + ')</span>' : '') + '</h4>' +
+      '<p class="hint">Duration ' + fmtDur(bk.dur) + (co.cls ? ' · ' + esc(co.cls) : '') +
+      ' · <b style="color:' + (av.full ? "#b42318" : "#147a3d") + '">' +
+      (av.full ? "FULL on this date" : av.left + " of " + av.total + " seats available") + '</b></p>' +
+      '<h4 style="font-size:15px;margin-top:16px">Choose date — availability har din alag hai</h4>' +
+      '<div class="date-chips">' + chips + '</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:6px">' +
+        '<div><h4 style="font-size:15px;margin:0">Passengers</h4><p class="hint" style="margin:2px 0 0">Utni hi seats chunni hongi</p></div>' +
+        '<div class="pax-stepper"><button type="button" data-pax="-1" aria-label="Fewer passengers">&minus;</button>' +
+        '<b>' + bk.pax + '</b><button type="button" data-pax="1" aria-label="More passengers">+</button></div>' +
+      '</div></div>' +
+    '<div class="panel"><h4>Select your seats</h4>' + seatMap + '</div>' +
+    summary + passengerForm() +
+    '<div class="sheet-actions">' +
+      '<button type="button" class="btn btn-ghost" data-close>Back to results</button>' +
+      '<button type="button" class="btn btn-yellow" id="confirmTravel"' + (av.full ? " disabled style=\"opacity:.5\"" : "") + '>Confirm Booking &amp; Get Ticket</button>' +
+    '</div>' +
+    '<p class="note" style="text-align:center">Sample availability and fares — final booking is confirmed on WhatsApp after your ticket is made.</p>',
+    overlay.classList.contains("open")
+  );
+
+  sheetContent.querySelectorAll("[data-date]").forEach(function(b){
+    b.addEventListener("click", function(){ captureForm(); bk.date = b.dataset.date; bk.seats = []; renderTravel(); });
+  });
+  sheetContent.querySelectorAll("[data-pax]").forEach(function(b){
+    b.addEventListener("click", function(){
+      captureForm();
+      bk.pax = Math.min(6, Math.max(1, bk.pax + (+b.dataset.pax)));
+      bk.seats = bk.seats.slice(0, bk.pax);
+      renderTravel();
+    });
+  });
+  sheetContent.querySelectorAll("[data-seat]").forEach(function(b){
+    b.addEventListener("click", function(){
+      captureForm();
+      var id = b.dataset.seat, i = bk.seats.indexOf(id);
+      if (i > -1) bk.seats.splice(i,1);
+      else if (bk.seats.length >= bk.pax){
+        renderTravel();
+        var h = $("#seatHint");
+        if (h) h.innerHTML = "<b style=\"color:#b42318\">" + bk.pax + (bk.pax>1?" seats":" seat") +
+          " already selected.</b> Pehle ek seat hatayein, ya passengers barhayein.";
+        return;
+      }
+      else bk.seats.push(id);
+      bk.seats.sort(function(a,b2){ return parseInt(a,10)-parseInt(b2,10) || a.localeCompare(b2); });
+      renderTravel();
+    });
+  });
+  var confirmBtn = $("#confirmTravel");
+  if (confirmBtn) confirmBtn.addEventListener("click", function(){
+    if (bk.seats.length !== bk.pax){
+      showErr("Please select " + bk.pax + (bk.pax>1 ? " seats" : " seat") + " first — green seats are available.");
+      return;
+    }
+    if (!validPassenger()) return;
+    showTicket({
+      title: co.name + " — " + modeSingular[bk.mode] + " Ticket",
+      from: bk.from, to: bk.to, date: niceDate(bk.date),
+      dep: fmtTime(co.time), arr: arr.label + (arr.plus ? " (" + arr.plus + ")" : ""),
+      seats: bk.seats.join(", "), pax: bk.pax, total: travelTotals().total,
+      extraLabel: co.cls ? "Class" : "Type", extraVal: co.cls || modeSingular[bk.mode]
+    });
+  });
+}
+
+/* ---------- tour / umrah booking ---------- */
+function departureDates(kind){
+  var dates = [], base = iso(today);
+  if (kind === "umrah"){
+    [16, 37, 58, 79].forEach(function(n){ dates.push(shiftDate(base, n)); });
+  } else {
+    var d = new Date(base + "T12:00:00");
+    while (dates.length < 4){
+      d.setDate(d.getDate() + 1);
+      if (d.getDay() === 5) dates.push(d.toISOString().slice(0,10)); /* Fridays */
+    }
+  }
+  return dates;
+}
+function placesLeft(name, dateVal, capacity){
+  var h = hashStr("pkg|" + name + "|" + dateVal);
+  if (h % 9 === 0) return 0;
+  return 2 + (h % (capacity - 1));
+}
+function openPackage(kind, tourIdx){
+  var pkg = kind === "umrah"
+    ? {name:"15 Days Umrah — Makkah & Madinah", img:"assets/photo-02.jpg", alt:"Kaaba in Masjid al-Haram, Makkah at night",
+       days:"15 Days", price:285000, capacity:30,
+       details:[["Hotel","Near the Haram in Makkah and near Masjid an-Nabawi in Madinah, walking distance."],
+                ["Flights","Return air ticket Karachi to Jeddah / Madinah included."],
+                ["Visa","Umrah visa processing included — passport aur photo chahiye hoga."],
+                ["Transport","Airport transfers and Makkah–Madinah travel included."],
+                ["Ziyarat","Makkah and Madinah ziyarat included in the package."]]}
+    : (function(t){
+        return {name:t.name + " Tour", img:t.img, alt:t.alt, days:t.days, price:t.price, capacity:20,
+          details:[["Hotel","Comfortable family hotel, " + t.days.split("/")[1].trim().toLowerCase() + " stay included."],
+                   ["Transport","AC vehicle from departure point, fuel and driver included."],
+                   ["Food","Daily breakfast included; lunch/dinner stops on the way."],
+                   ["Guide","Local guide for " + t.tags.slice(1).join(" and ") + "."],
+                   ["Route",t.desc]]};
+      })(DATA.tours[tourIdx]);
+  var dates = departureDates(kind);
+  bk = {kind:kind, pkg:pkg, dates:dates, date:dates[0], pax:2, name:"", phone:""};
+  renderPackage();
+}
+function renderPackage(){
+  var pkg = bk.pkg;
+  var left = placesLeft(pkg.name, bk.date, pkg.capacity);
+  bk.left = left;
+  var chips = bk.dates.map(function(dv){
+    var l = placesLeft(pkg.name, dv, pkg.capacity);
+    var dt = new Date(dv + "T12:00:00");
+    var cls = l===0 ? "full" : (l<=5 ? "low" : "");
+    var txt = l===0 ? "FULL" : l + " places left";
+    return '<button type="button" class="date-chip' + (dv===bk.date ? " sel" : "") + '" data-pdate="' + dv + '">' +
+      '<span>' + dt.toLocaleDateString("en-GB",{weekday:"short"}) + '</span><b>' +
+      dt.toLocaleDateString("en-GB",{day:"numeric",month:"short"}) + '</b>' +
+      '<span class="left ' + cls + '">' + txt + '</span></button>';
+  }).join("");
+  var total = pkg.price * bk.pax;
+
+  openSheet(
+    sheetHero(pkg.img, pkg.alt, bk.kind === "umrah" ? "UMRAH PACKAGE" : "TOUR PACKAGE", pkg.name,
+      pkg.days + " · " + fmt(pkg.price) + " per person (sample)") +
+    stepsBar(2) +
+    '<div class="panel"><h4>Departure dates &amp; availability</h4>' +
+      '<p class="hint">Har date par jagah alag hai — jo date full ho, doosri chunein.</p>' +
+      '<div class="date-chips">' + chips + '</div>' +
+      (left === 0
+        ? '<div class="full-note">This departure is <b>FULL</b>. Upar se koi aur date chunein.</div>'
+        : '<p class="hint" style="margin:4px 0 0"><span class="avail-pill ' + (left<=5?"low":"") + '"><i></i>' +
+          left + ' of ' + pkg.capacity + ' places left</span> &nbsp;Departure: <b>' + esc(niceDate(bk.date)) + '</b></p>') +
+      '<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:18px">' +
+        '<div><h4 style="font-size:15px;margin:0">Persons</h4><p class="hint" style="margin:2px 0 0">Kitne log jayenge?</p></div>' +
+        '<div class="pax-stepper"><button type="button" data-ppax="-1" aria-label="Fewer persons">&minus;</button>' +
+        '<b>' + bk.pax + '</b><button type="button" data-ppax="1" aria-label="More persons">+</button></div>' +
+      '</div></div>' +
+    '<div class="panel"><h4>Package mein kya kya hai</h4><ul class="detail-list">' +
+      pkg.details.map(function(d){
+        return '<li><span class="tick">&#10003;</span><span><b>' + esc(d[0]) + ':</b> ' + esc(d[1]) + '</span></li>';
+      }).join("") + '</ul></div>' +
+    '<div class="panel"><h4>Price summary</h4><div class="summary-lines">' +
+      '<div><span>' + esc(pkg.name) + '</span><b>' + fmt(pkg.price) + ' / person</b></div>' +
+      '<div><span>Persons</span><b>' + bk.pax + '</b></div>' +
+      '<div class="total"><span>Total</span><b>' + fmt(total) + '</b></div>' +
+    '</div><p class="hint" style="margin:12px 0 0">Sample price — final rate WhatsApp par confirm hoga.</p></div>' +
+    passengerForm() +
+    '<div class="sheet-actions">' +
+      '<button type="button" class="btn btn-ghost" data-close>Back</button>' +
+      '<button type="button" class="btn btn-yellow" id="confirmPkg"' + (left===0 ? " disabled style=\"opacity:.5\"" : "") + '>Confirm Booking &amp; Get Ticket</button>' +
+    '</div>',
+    overlay.classList.contains("open")
+  );
+
+  sheetContent.querySelectorAll("[data-pdate]").forEach(function(b){
+    b.addEventListener("click", function(){ captureForm(); bk.date = b.dataset.pdate; renderPackage(); });
+  });
+  sheetContent.querySelectorAll("[data-ppax]").forEach(function(b){
+    b.addEventListener("click", function(){
+      captureForm();
+      bk.pax = Math.min(10, Math.max(1, bk.pax + (+b.dataset.ppax)));
+      renderPackage();
+    });
+  });
+  var confirmBtn = $("#confirmPkg");
+  if (confirmBtn) confirmBtn.addEventListener("click", function(){
+    if (bk.pax > bk.left){
+      showErr("Only " + bk.left + " places left on this date. Persons kam karein ya doosri date chunein.");
+      return;
+    }
+    if (!validPassenger()) return;
+    showTicket({
+      title: pkg.name, from:"Karachi", to: bk.kind === "umrah" ? "Makkah & Madinah" : pkg.name.replace(" Tour",""),
+      date: niceDate(bk.date), dep:"Departure " + niceDate(bk.date), arr: pkg.days,
+      seats: bk.pax + (bk.pax>1 ? " places" : " place"), pax: bk.pax, total: pkg.price * bk.pax,
+      extraLabel:"Package", extraVal: pkg.days
+    });
+  });
+}
+
+/* ---------- ticket ---------- */
+function showTicket(t){
+  var ref = makeRef(t.title + bk.name + t.date);
+  var waMsg = "Assalam-o-Alaikum Moon Travel! I booked on your website:\n" +
+    "Booking No: " + ref + "\n" + t.title + "\n" +
+    "Route: " + t.from + " to " + t.to + "\n" +
+    "Date: " + t.date + "\nDeparture: " + t.dep + "\n" +
+    "Seats/Places: " + t.seats + "\nPassengers: " + t.pax + "\n" +
+    "Name: " + bk.name.trim() + "\nPhone: " + bk.phone.trim() + "\n" +
+    "Total: " + fmt(t.total) + " (sample)\nPlease confirm my booking.";
+  openSheet(
+    '<div style="padding-top:22px">' + stepsBar(3) +
+    '<div class="panel" style="text-align:center">' +
+      '<div style="width:64px;height:64px;border-radius:50%;background:#e8f7ee;color:#147a3d;display:grid;place-items:center;font-size:32px;font-weight:900;margin:0 auto 12px">&#10003;</div>' +
+      '<h4 style="font-size:24px">Booking ho gayi, ' + esc(bk.name.trim().split(" ")[0]) + '!</h4>' +
+      '<p class="hint" style="margin-bottom:0">Aap ki ticket tayyar hai. Ab sirf WhatsApp par bhej dein, hum final confirm kar denge.</p>' +
+    '</div>' +
+    '<div class="ticket">' +
+      '<div class="ticket-top"><div><small>MOON TRAVEL · KARACHI</small><b>' + esc(t.title) + '</b></div>' +
+      '<div class="ref"><small>BOOKING NO</small><b>' + ref + '</b></div></div>' +
+      '<div class="ticket-body">' +
+        '<div class="ticket-route"><div class="city"><b>' + esc(t.from) + '</b><span>' + esc(t.dep) + '</span></div>' +
+        '<div class="track"><div class="line"></div></div>' +
+        '<div class="city" style="text-align:right"><b>' + esc(t.to) + '</b><span>' + esc(t.arr) + '</span></div></div>' +
+        '<div class="ticket-grid">' +
+          '<div><small>PASSENGER</small><b>' + esc(bk.name.trim()) + '</b></div>' +
+          '<div><small>DATE</small><b>' + esc(t.date) + '</b></div>' +
+          '<div><small>SEATS / PLACES</small><b>' + esc(t.seats) + '</b></div>' +
+          '<div><small>' + esc(t.extraLabel.toUpperCase()) + '</small><b>' + esc(t.extraVal) + '</b></div>' +
+          '<div><small>PASSENGERS</small><b>' + t.pax + '</b></div>' +
+          '<div><small>PHONE</small><b>' + esc(bk.phone.trim()) + '</b></div>' +
+          '<div><small>TOTAL (SAMPLE)</small><b>' + fmt(t.total) + '</b></div>' +
+          '<div><small>STATUS</small><b style="color:#9a6200">Awaiting WhatsApp confirmation</b></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="barcode" aria-hidden="true"></div>' +
+      '<div class="ticket-foot">' + ref + ' · Sample ticket — final booking confirmed on WhatsApp</div>' +
+    '</div>' +
+    '<div class="sheet-actions">' +
+      '<button type="button" class="btn btn-ghost" id="dlTicket">Download Ticket</button>' +
+      '<a class="btn btn-wa" target="_blank" rel="noopener" href="' + waLink(waMsg) + '">Send Ticket on WhatsApp</a>' +
+    '</div>' +
+    '<div class="sheet-actions" style="margin-top:11px"><button type="button" class="btn btn-navy" data-close>Done</button></div>' +
+    '</div>'
+  );
+  $("#dlTicket").addEventListener("click", function(){
+    var text = "MOON TRAVEL, KARACHI\n" + t.title + "\nBooking No: " + ref + "\n" +
+      "Route: " + t.from + " to " + t.to + "\nDate: " + t.date + "\nDeparture: " + t.dep +
+      "\nSeats/Places: " + t.seats + "\nPassengers: " + t.pax + "\nName: " + bk.name.trim() +
+      "\nPhone: " + bk.phone.trim() + "\nTotal: " + fmt(t.total) + " (sample)\n" +
+      "Status: Awaiting WhatsApp confirmation — 0309-2089582\n";
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], {type:"text/plain"}));
+    a.download = "moon-travel-ticket-" + ref + ".txt";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+  });
+}
+
+/* ---------- tap handling: cards open booking, not WhatsApp ---------- */
+document.addEventListener("click", function(e){
+  var bookBtn = e.target.closest("[data-book]");
+  if (bookBtn){ openTravel(+bookBtn.dataset.book); return; }
+  var tourBtn = e.target.closest("[data-tour]");
+  if (tourBtn){ openPackage("tour", +tourBtn.dataset.tour); return; }
+  if (e.target.closest("#umrahBtn")){ openPackage("umrah"); return; }
+  var card = e.target.closest("[data-book-card]");
+  if (card && !e.target.closest("a")){ openTravel(+card.dataset.bookCard); return; }
+  var tcard = e.target.closest("[data-tour-card]");
+  if (tcard && !e.target.closest("a")){ openPackage("tour", +tcard.dataset.tourCard); }
+});
+document.addEventListener("keydown", function(e){
+  if (e.key !== "Enter" && e.key !== " ") return;
+  var card = e.target.closest && e.target.closest("[data-book-card],[data-tour-card]");
+  if (!card) return;
+  e.preventDefault();
+  if (card.dataset.bookCard !== undefined) openTravel(+card.dataset.bookCard);
+  else openPackage("tour", +card.dataset.tourCard);
+});
+
+renderResults(false);
+</script>
+</body>
+</html>
